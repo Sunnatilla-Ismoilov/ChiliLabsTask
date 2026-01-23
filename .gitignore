@@ -1,0 +1,57 @@
+# Build output
+/target/
+/build/
+out/
+uploads/
+data/
+
+# Logs
+*.log
+logs/
+
+# IDEs
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Spring Boot
+# Application secrets
+application*.yml
+application*.properties
+
+# Environment variables
+.env
+
+# Maven
+.mvn/wrapper/maven-wrapper.jar
+.mvn/wrapper/maven-wrapper.properties
+
+# Gradle
+.gradle/
+gradle-app.setting
+!gradle-wrapper.jar
+
+# Test coverage
+/coverage/
+/jacoco/
+jacoco.exec
+
+# Generated files
+*.class
+*.war
+*.ear
+*.jar

@@ -1,0 +1,36 @@
+server:
+  port: 3000
+
+spring:
+  datasource:
+    url: jdbc:h2:file:./data/appdb;AUTO_SERVER=TRUE
+    driverClassName: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+  servlet:
+    multipart:
+      max-file-size: 5MB
+      max-request-size: 6MB
+
+app:
+  base-url: http://localhost:3000
+  uploads:
+    dir: ./uploads
+    max-avatar-bytes: 5242880 # 5 MB
+  jwt:
+    access-secret: "change-me-access-secret-please-at-least-32-bytes-long"
+    refresh-secret: "change-me-refresh-secret-please-at-least-32-bytes-long"
+    access-ttl-seconds: 900     # 15 minutes
+    refresh-ttl-seconds: 2592000 # 30 days
+
+logging:
+  level:
+    org.springframework.security: INFO
